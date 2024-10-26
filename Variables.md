@@ -1,7 +1,9 @@
-## En este apartado se hace una descripción de los tipos de variables que se pueden crear en Dart.
+## En este apartado se hace una descripción de los tipos de variables y constantes que se pueden crear en Dart.
 * Variables con tipo.
 * Variables indefinidas (undefined).
 * Variables dinámicas (dynamic).
+* Constantes
+* Variables finales
 
 ### Variables con tipo.
 La definición de variables en Dart es muy parecido a la creación en cualquier otro lenguaje, es decir, definimos el tipo de variable, después definimos el nombre de la variable y es importante siempre inicializar con un valor.
@@ -49,9 +51,25 @@ _print(variableDinamica);_
 
 En el ejemplo anterior, vemos como una variable dinámica se le ha asignado un valor numérico y luego se ha escrito una cadena.
 
+### Constantes.
+Las constantes se definen de la siguiente forma:
 
+_const String constante = 'valor';_
 
+Evidentemente, una constante no puede cambiar su valor.
 
+### Variables finales.
+Las varialbes finales son aquellas que no permiten cambiar su valor pero si se quiere cambiar se puede volver a definir.
+
+_final String nombre = 'Pepe';_
+
+No se puede cambiar el nombre con 
+
+_nombre = 'Juan'; _
+
+sino que es necesario volver a redefinirla 
+
+_final String nombre = 'Juan';_
 
 
 
