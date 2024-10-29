@@ -8,8 +8,8 @@ Al crear un proyecto en Dart automáticamente se crea la siguiente estructura.
 
 Básicamente las carpetas que interesan son las siguientes:
 
-* bin: Es el directorio donde se encuentra la clase desde donde se inicia la aplicación (donde se encuentra el main de la clase principal).
-* lib: Directorio donde se encuentran todas las clases y librerías adicionales a utilizar en nuestro proyecto.
+* **bin:** Es el directorio donde se encuentra la clase desde donde se inicia la aplicación (donde se encuentra el main de la clase principal).
+* **lib:** Directorio donde se encuentran todas las clases y librerías adicionales a utilizar en nuestro proyecto.
 
 Archivos de configuración:
 
