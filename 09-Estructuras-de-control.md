@@ -3,13 +3,13 @@ En este apartado se definirán las estructuras de control que se usan en Dart.
 ## Notación en cascada.
 Esto no es propiamente una estructura de control pero es una forma de poder hacer varias operaciones de un objeto a la vez.
 
-listaEnteros
+`listaEnteros`
 
-        ..clear()
+  `..clear()`
 
-  ..add(10)
+  `..add(10)`
 
-  ..addAll([11,22,23,42]);
+  `..addAll([11,22,23,42]);`
 
 ## Bloque IF, Else.
 
